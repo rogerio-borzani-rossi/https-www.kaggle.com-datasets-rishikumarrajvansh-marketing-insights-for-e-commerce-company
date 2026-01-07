@@ -1,1 +1,1 @@
-# https-www.kaggle.com-datasets-rishikumarrajvansh-marketing-insights-for-e-commerce-company
+# Kaggle marketing-insights-for-e-commerce-company
